@@ -238,7 +238,6 @@ _Pvt_Extensions
 # Docs
 docs
 
-**/appsettings.json
 **/appsettings.*.json
 !**/appsettings.Template.json
 !**/GZCTF.AppHost/appsettings*.json
